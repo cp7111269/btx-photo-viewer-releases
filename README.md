@@ -1,0 +1,63 @@
+# BTX Photo Viewer
+
+**English** · [中文](#中文)
+
+Free photo viewer and organiser for Windows, by BT xTech Sdn Bhd.
+
+## Download
+
+1. Open **[Releases](../../releases/latest)**.
+2. Download **`BTXPhotoViewer-win-Setup.exe`** and run it.
+
+- Windows 10 / 11 (64-bit). No admin rights needed.
+- The app updates itself: new versions download quietly and install when you close the app.
+- If Windows shows "Windows protected your PC" the first time, click **More info → Run anyway**.
+
+## Features
+
+- **Opens every photo type** without Windows extensions: JPG, PNG, HEIC/HEIF (iPhone), AVIF, WebP, JPEG XL, TIFF, GIF, PSD, SVG and camera RAW (CR2/CR3, NEF, ARW, DNG, RAF, ORF…).
+- **Fast browsing**: folder tree like Explorer, big thumbnail wall, photos grouped by folder and date.
+- **Quick viewer**: double-click a photo in Explorer — full screen or in a normal window, Esc to close.
+- **Simple edits**: crop, straighten, widen (add border), lighting and colour fixes, red-eye, effects, text. Originals are never changed without asking.
+- **Online photos**: Google Drive, OneDrive and Synology Photos.
+- Slideshow, star ratings, captions, export, print. English and Chinese interface.
+
+## Licence
+
+Free to use (freeware). © 2026 BT xTech Sdn Bhd. All rights reserved.
+This page only hosts the installer and updates; the source code is not public.
+
+Support: support@btxtech.my
+
+---
+
+# 中文
+
+[English](#btx-photo-viewer) · **中文**
+
+免费的 Windows 看图和照片管理软件，由 BT xTech Sdn Bhd 出品。
+
+## 下载
+
+1. 打开 **[Releases](../../releases/latest)**。
+2. 下载 **`BTXPhotoViewer-win-Setup.exe`**，双击安装。
+
+- 支持 Windows 10 / 11（64 位），不需要管理员权限。
+- 软件会自动更新：新版本在后台下载，关闭软件时自动安装。
+- 第一次安装时如果 Windows 提示「Windows 已保护你的电脑」，点 **更多信息 → 仍要运行**。
+
+## 功能
+
+- **什么格式都能打开**，不用装 Windows 扩展：JPG、PNG、HEIC/HEIF（iPhone）、AVIF、WebP、JPEG XL、TIFF、GIF、PSD、SVG 和相机 RAW（CR2/CR3、NEF、ARW、DNG、RAF、ORF…）。
+- **浏览很快**：像资源管理器一样的文件夹树，大缩略图墙，按文件夹和日期分组。
+- **快速看图**：在资源管理器双击照片即可打开，全屏或普通窗口都可以，Esc 关闭。
+- **简单编辑**：裁剪、拉直、加宽（加边框）、光线和颜色调整、去红眼、特效、加文字。不会在你不知道的情况下改动原图。
+- **网络相册**：Google Drive、OneDrive、Synology Photos。
+- 幻灯片、星级、说明文字、导出、打印。中文和英文界面。
+
+## 授权
+
+免费使用。© 2026 BT xTech Sdn Bhd 版权所有。
+本页面只提供安装包和更新，不含源代码。
+
+联系：support@btxtech.my
