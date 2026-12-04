@@ -1,4 +1,4 @@
-# BTX Photo Viewer
+# BT xPhoto Viewer
 
 **English** · [中文](#中文)
 
@@ -7,9 +7,11 @@ Free photo viewer and organiser for Windows, by BT xTech Sdn Bhd.
 ## Download
 
 1. Open **[Releases](../../releases/latest)**.
-2. Download **`BTXPhotoViewer-win-Setup.exe`** and run it.
+2. Download **`BT-xPhoto-Viewer-Setup.exe`** and run it.
+3. Accept the terms of use, choose the install folder (or keep the suggested one) and click **Install**.
 
 - Windows 10 / 11 (64-bit). No admin rights needed.
+- After installing you find it in the Start menu under **BT xPhoto Viewer** (with *Uninstall BT xPhoto Viewer* next to it).
 - The app updates itself: new versions download quietly and install when you close the app.
 - If Windows shows "Windows protected your PC" the first time, click **More info → Run anyway**.
 
@@ -33,16 +35,18 @@ Support: support@btxtech.my
 
 # 中文
 
-[English](#btx-photo-viewer) · **中文**
+[English](#bt-xphoto-viewer) · **中文**
 
 免费的 Windows 看图和照片管理软件，由 BT xTech Sdn Bhd 出品。
 
 ## 下载
 
 1. 打开 **[Releases](../../releases/latest)**。
-2. 下载 **`BTXPhotoViewer-win-Setup.exe`**，双击安装。
+2. 下载 **`BT-xPhoto-Viewer-Setup.exe`**，双击安装。
+3. 接受使用条款，选择安装文件夹（或用默认的），点 **Install**。
 
 - 支持 Windows 10 / 11（64 位），不需要管理员权限。
+- 安装后在开始菜单的 **BT xPhoto Viewer** 文件夹里，旁边有 *Uninstall BT xPhoto Viewer*（卸载）。
 - 软件会自动更新：新版本在后台下载，关闭软件时自动安装。
 - 第一次安装时如果 Windows 提示「Windows 已保护你的电脑」，点 **更多信息 → 仍要运行**。
 
